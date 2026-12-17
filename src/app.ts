@@ -1,3 +1,4 @@
+import examples from "./culture.json";
 import { punct } from "./core";
 import { align, automatic, han, type Cell } from "./core";
 const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
@@ -43,12 +44,37 @@ btn("clear", () => {
   setFields("", "");
   h.focus();
 });
-btn("example", () => {
-  setFields(
-    sample,
-    "Nǐ hǎo! Wǒ xǐhuan xuéxí Zhōngwén.\nMei3 tian1 yi1 dian3 dian3!",
-  );
-  generate();
+let exampleIndex = Math.floor(Math.random() * examples.length);
+let used = false;
+function previewExample() {
+  const text = examples[exampleIndex];
+  h.placeholder = "Example\n" + text;
+  pin.placeholder = "Pinyin";
+  say.placeholder = "Spoken Pinyin";
+  automatic(text).then(([p,s]) => {
+    if (examples[exampleIndex] !== text) return;
+    pin.placeholder = "Example\n" + p;
+    say.placeholder = s;
+  }).catch(() => {});
+}
+previewExample();
+btn("example", async () => {
+  if (used) {
+    exampleIndex = (exampleIndex + 1 + Math.floor(Math.random() * (examples.length - 1))) % examples.length;
+    previewExample();
+  }
+  used = true;
+  $("example").textContent = "Another example";
+  const text = examples[exampleIndex];
+  setFields(text, "");
+  try {
+    const [p,s] = await automatic(text);
+    if (h.value !== text || pin.value || say.value) return;
+    setFields(text,p,s);
+    generate();
+  } catch {
+    if (h.value === text) message("Could not generate Pinyin. Try another example.");
+  }
 });
 btn("auto", async () => {
   const input = h.value;
