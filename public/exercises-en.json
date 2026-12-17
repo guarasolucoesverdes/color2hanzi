@@ -1,0 +1,2477 @@
+{
+  "version": 1,
+  "exercises": [
+    {
+      "id": 1,
+      "hsk": 1,
+      "hanzi": "你好！",
+      "translation": "Hello!",
+      "units": [
+        "你",
+        "好"
+      ],
+      "pinyin": {
+        "lexical": "Nǐ hǎo!",
+        "spoken": "Ní hǎo!"
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3
+        ],
+        "spoken": [
+          2,
+          3
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 2,
+      "hsk": 1,
+      "hanzi": "我很好。",
+      "translation": "I'm doing well.",
+      "units": [
+        "我",
+        "很",
+        "好"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ hěn hǎo.",
+        "spoken": "Wó hén hǎo."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3
+        ],
+        "spoken": [
+          2,
+          2,
+          3
+        ]
+      },
+      "spokenAccepted": [
+        {
+          "tones": [
+            3,
+            2,
+            3
+          ],
+          "pinyin": "Wǒ hén hǎo."
+        }
+      ],
+      "tags": [
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 3,
+      "hsk": 1,
+      "hanzi": "不客气。",
+      "translation": "You're welcome.",
+      "units": [
+        "不",
+        "客",
+        "气"
+      ],
+      "pinyin": {
+        "lexical": "Bù kèqi.",
+        "spoken": "Bú kèqi."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          4,
+          5
+        ],
+        "spoken": [
+          2,
+          4,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 4,
+      "hsk": 1,
+      "hanzi": "不是我的。",
+      "translation": "It's not mine.",
+      "units": [
+        "不",
+        "是",
+        "我",
+        "的"
+      ],
+      "pinyin": {
+        "lexical": "Bù shì wǒ de.",
+        "spoken": "Bú shì wǒ de."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          4,
+          3,
+          5
+        ],
+        "spoken": [
+          2,
+          4,
+          3,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 5,
+      "hsk": 1,
+      "hanzi": "我要一个。",
+      "translation": "I'll take one.",
+      "units": [
+        "我",
+        "要",
+        "一",
+        "个"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ yào yī gè.",
+        "spoken": "Wǒ yào yí gè."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          4,
+          1,
+          4
+        ],
+        "spoken": [
+          3,
+          4,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 6,
+      "hsk": 1,
+      "hanzi": "请喝茶。",
+      "translation": "Please have some tea.",
+      "units": [
+        "请",
+        "喝",
+        "茶"
+      ],
+      "pinyin": {
+        "lexical": "Qǐng hē chá.",
+        "spoken": "Qǐng hē chá."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          1,
+          2
+        ],
+        "spoken": [
+          3,
+          1,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "no-change"
+      ]
+    },
+    {
+      "id": 7,
+      "hsk": 1,
+      "hanzi": "我不去。",
+      "translation": "I'm not going.",
+      "units": [
+        "我",
+        "不",
+        "去"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ bù qù.",
+        "spoken": "Wǒ bú qù."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          4,
+          4
+        ],
+        "spoken": [
+          3,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 8,
+      "hsk": 1,
+      "hanzi": "他想买水果。",
+      "translation": "He wants to buy some fruit.",
+      "units": [
+        "他",
+        "想",
+        "买",
+        "水",
+        "果"
+      ],
+      "pinyin": {
+        "lexical": "Tā xiǎng mǎi shuǐguǒ.",
+        "spoken": "Tā xiáng mái shuíguǒ."
+      },
+      "tones": {
+        "lexical": [
+          1,
+          3,
+          3,
+          3,
+          3
+        ],
+        "spoken": [
+          1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 9,
+      "hsk": 1,
+      "hanzi": "我不会说汉语。",
+      "translation": "I can't speak Chinese.",
+      "units": [
+        "我",
+        "不",
+        "会",
+        "说",
+        "汉",
+        "语"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ bù huì shuō Hànyǔ.",
+        "spoken": "Wǒ bú huì shuō Hànyǔ."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          4,
+          4,
+          1,
+          4,
+          3
+        ],
+        "spoken": [
+          3,
+          2,
+          4,
+          1,
+          4,
+          3
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 10,
+      "hsk": 1,
+      "hanzi": "我们一起去吧。",
+      "translation": "Let's go together.",
+      "units": [
+        "我",
+        "们",
+        "一",
+        "起",
+        "去",
+        "吧"
+      ],
+      "pinyin": {
+        "lexical": "Wǒmen yīqǐ qù ba.",
+        "spoken": "Wǒmen yìqǐ qù ba."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          5,
+          1,
+          3,
+          4,
+          5
+        ],
+        "spoken": [
+          3,
+          5,
+          4,
+          3,
+          4,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 11,
+      "hsk": 2,
+      "hanzi": "你可以帮我吗？",
+      "translation": "Can you help me?",
+      "units": [
+        "你",
+        "可",
+        "以",
+        "帮",
+        "我",
+        "吗"
+      ],
+      "pinyin": {
+        "lexical": "Nǐ kěyǐ bāng wǒ ma?",
+        "spoken": "Ní kéyǐ bāng wǒ ma?"
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3,
+          1,
+          3,
+          5
+        ],
+        "spoken": [
+          2,
+          2,
+          3,
+          1,
+          3,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 12,
+      "hsk": 2,
+      "hanzi": "我每天早上跑步。",
+      "translation": "I go running every morning.",
+      "units": [
+        "我",
+        "每",
+        "天",
+        "早",
+        "上",
+        "跑",
+        "步"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ měitiān zǎoshang pǎobù.",
+        "spoken": "Wó měitiān zǎoshang pǎobù."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          1,
+          3,
+          5,
+          3,
+          4
+        ],
+        "spoken": [
+          2,
+          3,
+          1,
+          3,
+          5,
+          3,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 13,
+      "hsk": 2,
+      "hanzi": "这件衣服不太贵。",
+      "translation": "This piece of clothing isn't too expensive.",
+      "units": [
+        "这",
+        "件",
+        "衣",
+        "服",
+        "不",
+        "太",
+        "贵"
+      ],
+      "pinyin": {
+        "lexical": "Zhè jiàn yīfu bù tài guì.",
+        "spoken": "Zhè jiàn yīfu bú tài guì."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          4,
+          1,
+          5,
+          4,
+          4,
+          4
+        ],
+        "spoken": [
+          4,
+          4,
+          1,
+          5,
+          2,
+          4,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 14,
+      "hsk": 2,
+      "hanzi": "请等我一下。",
+      "translation": "Please wait a moment for me.",
+      "units": [
+        "请",
+        "等",
+        "我",
+        "一",
+        "下"
+      ],
+      "pinyin": {
+        "lexical": "Qǐng děng wǒ yīxià.",
+        "spoken": "Qíng déng wǒ yíxià."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3,
+          1,
+          4
+        ],
+        "spoken": [
+          2,
+          2,
+          3,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "third-tone-chain",
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 15,
+      "hsk": 2,
+      "hanzi": "他一点儿也不累。",
+      "translation": "He's not tired at all.",
+      "units": [
+        "他",
+        "一",
+        "点儿",
+        "也",
+        "不",
+        "累"
+      ],
+      "pinyin": {
+        "lexical": "Tā yīdiǎnr yě bù lèi.",
+        "spoken": "Tā yìdiǎnr yě bú lèi."
+      },
+      "tones": {
+        "lexical": [
+          1,
+          1,
+          3,
+          3,
+          4,
+          4
+        ],
+        "spoken": [
+          1,
+          4,
+          3,
+          3,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "erhua",
+        "third-tone-pair",
+        "yi-sandhi",
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 16,
+      "hsk": 2,
+      "hanzi": "我买了一本书。",
+      "translation": "I bought a book.",
+      "units": [
+        "我",
+        "买",
+        "了",
+        "一",
+        "本",
+        "书"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ mǎi le yī běn shū.",
+        "spoken": "Wó mǎi le yì běn shū."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          5,
+          1,
+          3,
+          1
+        ],
+        "spoken": [
+          2,
+          3,
+          5,
+          4,
+          3,
+          1
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair",
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 17,
+      "hsk": 2,
+      "hanzi": "你喜欢哪种颜色？",
+      "translation": "Which color do you like?",
+      "units": [
+        "你",
+        "喜",
+        "欢",
+        "哪",
+        "种",
+        "颜",
+        "色"
+      ],
+      "pinyin": {
+        "lexical": "Nǐ xǐhuan nǎ zhǒng yánsè?",
+        "spoken": "Ní xǐhuan ná zhǒng yánsè?"
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          5,
+          3,
+          3,
+          2,
+          4
+        ],
+        "spoken": [
+          2,
+          3,
+          5,
+          2,
+          3,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 18,
+      "hsk": 2,
+      "hanzi": "我不想吃米饭。",
+      "translation": "I don't want to eat rice.",
+      "units": [
+        "我",
+        "不",
+        "想",
+        "吃",
+        "米",
+        "饭"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ bù xiǎng chī mǐfàn.",
+        "spoken": "Wǒ bù xiǎng chī mǐfàn."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          4,
+          3,
+          1,
+          3,
+          4
+        ],
+        "spoken": [
+          3,
+          4,
+          3,
+          1,
+          3,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "no-change"
+      ]
+    },
+    {
+      "id": 19,
+      "hsk": 2,
+      "hanzi": "我们都觉得很好。",
+      "translation": "We all think it's great.",
+      "units": [
+        "我",
+        "们",
+        "都",
+        "觉",
+        "得",
+        "很",
+        "好"
+      ],
+      "pinyin": {
+        "lexical": "Wǒmen dōu juéde hěn hǎo.",
+        "spoken": "Wǒmen dōu juéde hén hǎo."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          5,
+          1,
+          2,
+          5,
+          3,
+          3
+        ],
+        "spoken": [
+          3,
+          5,
+          1,
+          2,
+          5,
+          2,
+          3
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 20,
+      "hsk": 2,
+      "hanzi": "你的手表很漂亮。",
+      "translation": "Your watch is beautiful.",
+      "units": [
+        "你",
+        "的",
+        "手",
+        "表",
+        "很",
+        "漂",
+        "亮"
+      ],
+      "pinyin": {
+        "lexical": "Nǐ de shǒubiǎo hěn piàoliang.",
+        "spoken": "Nǐ de shóubiǎo hěn piàoliang."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          5,
+          3,
+          3,
+          3,
+          4,
+          5
+        ],
+        "spoken": [
+          3,
+          5,
+          2,
+          3,
+          3,
+          4,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 21,
+      "hsk": 3,
+      "hanzi": "我打算明年去中国。",
+      "translation": "I plan to go to China next year.",
+      "units": [
+        "我",
+        "打",
+        "算",
+        "明",
+        "年",
+        "去",
+        "中",
+        "国"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ dǎsuàn míngnián qù Zhōngguó.",
+        "spoken": "Wó dǎsuàn míngnián qù Zhōngguó."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          4,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        "spoken": [
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          1,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 22,
+      "hsk": 3,
+      "hanzi": "这个问题一点儿也不难。",
+      "translation": "This question isn't difficult at all.",
+      "units": [
+        "这",
+        "个",
+        "问",
+        "题",
+        "一",
+        "点儿",
+        "也",
+        "不",
+        "难"
+      ],
+      "pinyin": {
+        "lexical": "Zhège wèntí yīdiǎnr yě bù nán.",
+        "spoken": "Zhège wèntí yìdiǎnr yě bù nán."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          5,
+          4,
+          2,
+          1,
+          3,
+          3,
+          4,
+          2
+        ],
+        "spoken": [
+          4,
+          5,
+          4,
+          2,
+          4,
+          3,
+          3,
+          4,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "erhua",
+        "third-tone-pair",
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 23,
+      "hsk": 3,
+      "hanzi": "你最好不要迟到。",
+      "translation": "You'd better not be late.",
+      "units": [
+        "你",
+        "最",
+        "好",
+        "不",
+        "要",
+        "迟",
+        "到"
+      ],
+      "pinyin": {
+        "lexical": "Nǐ zuì hǎo bù yào chídào.",
+        "spoken": "Nǐ zuì hǎo bú yào chídào."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          4,
+          3,
+          4,
+          4,
+          2,
+          4
+        ],
+        "spoken": [
+          3,
+          4,
+          3,
+          2,
+          4,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 24,
+      "hsk": 3,
+      "hanzi": "我把雨伞忘在家里了。",
+      "translation": "I left my umbrella at home.",
+      "units": [
+        "我",
+        "把",
+        "雨",
+        "伞",
+        "忘",
+        "在",
+        "家",
+        "里",
+        "了"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ bǎ yǔsǎn wàng zài jiālǐ le.",
+        "spoken": "Wó bá yúsǎn wàng zài jiālǐ le."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          1,
+          3,
+          5
+        ],
+        "spoken": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 25,
+      "hsk": 3,
+      "hanzi": "他们两个长得一模一样。",
+      "translation": "The two of them look exactly alike.",
+      "units": [
+        "他",
+        "们",
+        "两",
+        "个",
+        "长",
+        "得",
+        "一",
+        "模",
+        "一",
+        "样"
+      ],
+      "pinyin": {
+        "lexical": "Tāmen liǎng gè zhǎng de yīmúyīyàng.",
+        "spoken": "Tāmen liǎng gè zhǎng de yìmúyíyàng."
+      },
+      "tones": {
+        "lexical": [
+          1,
+          5,
+          3,
+          4,
+          3,
+          5,
+          1,
+          2,
+          1,
+          4
+        ],
+        "spoken": [
+          1,
+          5,
+          3,
+          4,
+          3,
+          5,
+          4,
+          2,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 26,
+      "hsk": 3,
+      "hanzi": "请把你的手机关掉。",
+      "translation": "Please turn off your phone.",
+      "units": [
+        "请",
+        "把",
+        "你",
+        "的",
+        "手",
+        "机",
+        "关",
+        "掉"
+      ],
+      "pinyin": {
+        "lexical": "Qǐng bǎ nǐ de shǒujī guāndiào.",
+        "spoken": "Qíng bǎ nǐ de shǒujī guāndiào."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3,
+          5,
+          3,
+          1,
+          1,
+          4
+        ],
+        "spoken": [
+          2,
+          3,
+          3,
+          5,
+          3,
+          1,
+          1,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 27,
+      "hsk": 3,
+      "hanzi": "我每天晚上都要洗澡。",
+      "translation": "I take a shower every evening.",
+      "units": [
+        "我",
+        "每",
+        "天",
+        "晚",
+        "上",
+        "都",
+        "要",
+        "洗",
+        "澡"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ měitiān wǎnshang dōu yào xǐzǎo.",
+        "spoken": "Wó měitiān wǎnshang dōu yào xízǎo."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          1,
+          3,
+          5,
+          1,
+          4,
+          3,
+          3
+        ],
+        "spoken": [
+          2,
+          3,
+          1,
+          3,
+          5,
+          1,
+          4,
+          2,
+          3
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 28,
+      "hsk": 3,
+      "hanzi": "这个地方我以前来过。",
+      "translation": "I've been here before.",
+      "units": [
+        "这",
+        "个",
+        "地",
+        "方",
+        "我",
+        "以",
+        "前",
+        "来",
+        "过"
+      ],
+      "pinyin": {
+        "lexical": "Zhège dìfang wǒ yǐqián lái guo.",
+        "spoken": "Zhège dìfang wó yǐqián lái guo."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          5,
+          4,
+          5,
+          3,
+          3,
+          2,
+          2,
+          5
+        ],
+        "spoken": [
+          4,
+          5,
+          4,
+          5,
+          2,
+          3,
+          2,
+          2,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 29,
+      "hsk": 3,
+      "hanzi": "他对历史很感兴趣。",
+      "translation": "He's very interested in history.",
+      "units": [
+        "他",
+        "对",
+        "历",
+        "史",
+        "很",
+        "感",
+        "兴",
+        "趣"
+      ],
+      "pinyin": {
+        "lexical": "Tā duì lìshǐ hěn gǎn xìngqù.",
+        "spoken": "Tā duì lìshǐ hén gǎn xìngqù."
+      },
+      "tones": {
+        "lexical": [
+          1,
+          4,
+          4,
+          3,
+          3,
+          3,
+          4,
+          4
+        ],
+        "spoken": [
+          1,
+          4,
+          4,
+          3,
+          2,
+          3,
+          4,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 30,
+      "hsk": 3,
+      "hanzi": "你必须把作业写完。",
+      "translation": "You have to finish your homework.",
+      "units": [
+        "你",
+        "必",
+        "须",
+        "把",
+        "作",
+        "业",
+        "写",
+        "完"
+      ],
+      "pinyin": {
+        "lexical": "Nǐ bìxū bǎ zuòyè xiěwán.",
+        "spoken": "Nǐ bìxū bǎ zuòyè xiěwán."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          4,
+          1,
+          3,
+          4,
+          4,
+          3,
+          2
+        ],
+        "spoken": [
+          3,
+          4,
+          1,
+          3,
+          4,
+          4,
+          3,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "no-change"
+      ]
+    },
+    {
+      "id": 31,
+      "hsk": 4,
+      "hanzi": "无论发生什么，我都会支持你。",
+      "translation": "No matter what happens, I'll support you.",
+      "units": [
+        "无",
+        "论",
+        "发",
+        "生",
+        "什",
+        "么",
+        "我",
+        "都",
+        "会",
+        "支",
+        "持",
+        "你"
+      ],
+      "pinyin": {
+        "lexical": "Wúlùn fāshēng shénme, wǒ dōu huì zhīchí nǐ.",
+        "spoken": "Wúlùn fāshēng shénme, wǒ dōu huì zhīchí nǐ."
+      },
+      "tones": {
+        "lexical": [
+          2,
+          4,
+          1,
+          1,
+          2,
+          5,
+          3,
+          1,
+          4,
+          1,
+          2,
+          3
+        ],
+        "spoken": [
+          2,
+          4,
+          1,
+          1,
+          2,
+          5,
+          3,
+          1,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "no-change"
+      ]
+    },
+    {
+      "id": 32,
+      "hsk": 4,
+      "hanzi": "这件事说起来容易，做起来难。",
+      "translation": "That's easier said than done.",
+      "units": [
+        "这",
+        "件",
+        "事",
+        "说",
+        "起",
+        "来",
+        "容",
+        "易",
+        "做",
+        "起",
+        "来",
+        "难"
+      ],
+      "pinyin": {
+        "lexical": "Zhè jiàn shì shuō qǐlái róngyì, zuò qǐlái nán.",
+        "spoken": "Zhè jiàn shì shuō qǐlái róngyì, zuò qǐlái nán."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          4,
+          4,
+          1,
+          3,
+          2,
+          2,
+          4,
+          4,
+          3,
+          2,
+          2
+        ],
+        "spoken": [
+          4,
+          4,
+          4,
+          1,
+          3,
+          2,
+          2,
+          4,
+          4,
+          3,
+          2,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "no-change"
+      ]
+    },
+    {
+      "id": 33,
+      "hsk": 4,
+      "hanzi": "我本来想给你打电话的。",
+      "translation": "I was going to call you.",
+      "units": [
+        "我",
+        "本",
+        "来",
+        "想",
+        "给",
+        "你",
+        "打",
+        "电",
+        "话",
+        "的"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ běnlái xiǎng gěi nǐ dǎ diànhuà de.",
+        "spoken": "Wó běnlái xiáng géi ní dǎ diànhuà de."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5
+        ],
+        "spoken": [
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 34,
+      "hsk": 4,
+      "hanzi": "他一向对工作非常认真。",
+      "translation": "He has always taken his work very seriously.",
+      "units": [
+        "他",
+        "一",
+        "向",
+        "对",
+        "工",
+        "作",
+        "非",
+        "常",
+        "认",
+        "真"
+      ],
+      "pinyin": {
+        "lexical": "Tā yīxiàng duì gōngzuò fēicháng rènzhēn.",
+        "spoken": "Tā yíxiàng duì gōngzuò fēicháng rènzhēn."
+      },
+      "tones": {
+        "lexical": [
+          1,
+          1,
+          4,
+          4,
+          1,
+          4,
+          1,
+          2,
+          4,
+          1
+        ],
+        "spoken": [
+          1,
+          2,
+          4,
+          4,
+          1,
+          4,
+          1,
+          2,
+          4,
+          1
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 35,
+      "hsk": 4,
+      "hanzi": "你千万不要把秘密告诉别人。",
+      "translation": "Make sure you don't tell anyone the secret.",
+      "units": [
+        "你",
+        "千",
+        "万",
+        "不",
+        "要",
+        "把",
+        "秘",
+        "密",
+        "告",
+        "诉",
+        "别",
+        "人"
+      ],
+      "pinyin": {
+        "lexical": "Nǐ qiānwàn bù yào bǎ mìmì gàosu biérén.",
+        "spoken": "Nǐ qiānwàn bú yào bǎ mìmì gàosu biérén."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          1,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          5,
+          2,
+          2
+        ],
+        "spoken": [
+          3,
+          1,
+          4,
+          2,
+          4,
+          3,
+          4,
+          4,
+          4,
+          5,
+          2,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 36,
+      "hsk": 4,
+      "hanzi": "这里的风景美得让人吃惊。",
+      "translation": "The scenery here is breathtaking.",
+      "units": [
+        "这",
+        "里",
+        "的",
+        "风",
+        "景",
+        "美",
+        "得",
+        "让",
+        "人",
+        "吃",
+        "惊"
+      ],
+      "pinyin": {
+        "lexical": "Zhèlǐ de fēngjǐng měi de ràng rén chījīng.",
+        "spoken": "Zhèlǐ de fēngjíng měi de ràng rén chījīng."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          3,
+          5,
+          1,
+          3,
+          3,
+          5,
+          4,
+          2,
+          1,
+          1
+        ],
+        "spoken": [
+          4,
+          3,
+          5,
+          1,
+          2,
+          3,
+          5,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 37,
+      "hsk": 4,
+      "hanzi": "我已经习惯了这里的生活。",
+      "translation": "I've gotten used to life here.",
+      "units": [
+        "我",
+        "已",
+        "经",
+        "习",
+        "惯",
+        "了",
+        "这",
+        "里",
+        "的",
+        "生",
+        "活"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ yǐjīng xíguàn le zhèlǐ de shēnghuó.",
+        "spoken": "Wó yǐjīng xíguàn le zhèlǐ de shēnghuó."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          1,
+          2,
+          4,
+          5,
+          4,
+          3,
+          5,
+          1,
+          2
+        ],
+        "spoken": [
+          2,
+          3,
+          1,
+          2,
+          4,
+          5,
+          4,
+          3,
+          5,
+          1,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 38,
+      "hsk": 4,
+      "hanzi": "难道你一点儿也不后悔吗？",
+      "translation": "Don't you regret it even a little?",
+      "units": [
+        "难",
+        "道",
+        "你",
+        "一",
+        "点儿",
+        "也",
+        "不",
+        "后",
+        "悔",
+        "吗"
+      ],
+      "pinyin": {
+        "lexical": "Nándào nǐ yīdiǎnr yě bù hòuhuǐ ma?",
+        "spoken": "Nándào nǐ yìdiǎnr yě bú hòuhuǐ ma?"
+      },
+      "tones": {
+        "lexical": [
+          2,
+          4,
+          3,
+          1,
+          3,
+          3,
+          4,
+          4,
+          3,
+          5
+        ],
+        "spoken": [
+          2,
+          4,
+          3,
+          4,
+          3,
+          3,
+          2,
+          4,
+          3,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "erhua",
+        "third-tone-pair",
+        "yi-sandhi",
+        "bu-sandhi"
+      ]
+    },
+    {
+      "id": 39,
+      "hsk": 4,
+      "hanzi": "我们应该保护自然环境。",
+      "translation": "We should protect the natural environment.",
+      "units": [
+        "我",
+        "们",
+        "应",
+        "该",
+        "保",
+        "护",
+        "自",
+        "然",
+        "环",
+        "境"
+      ],
+      "pinyin": {
+        "lexical": "Wǒmen yīnggāi bǎohù zìrán huánjìng.",
+        "spoken": "Wǒmen yīnggāi bǎohù zìrán huánjìng."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          5,
+          1,
+          1,
+          3,
+          4,
+          4,
+          2,
+          2,
+          4
+        ],
+        "spoken": [
+          3,
+          5,
+          1,
+          1,
+          3,
+          4,
+          4,
+          2,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "no-change"
+      ]
+    },
+    {
+      "id": 40,
+      "hsk": 4,
+      "hanzi": "他不仅聪明，而且很努力。",
+      "translation": "He's both smart and hardworking.",
+      "units": [
+        "他",
+        "不",
+        "仅",
+        "聪",
+        "明",
+        "而",
+        "且",
+        "很",
+        "努",
+        "力"
+      ],
+      "pinyin": {
+        "lexical": "Tā bùjǐn cōngming, érqiě hěn nǔlì.",
+        "spoken": "Tā bùjǐn cōngming, érqié hén nǔlì."
+      },
+      "tones": {
+        "lexical": [
+          1,
+          4,
+          3,
+          1,
+          5,
+          2,
+          3,
+          3,
+          3,
+          4
+        ],
+        "spoken": [
+          1,
+          4,
+          3,
+          1,
+          5,
+          2,
+          2,
+          2,
+          3,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 41,
+      "hsk": 5,
+      "hanzi": "展览馆里展出了许多珍贵的文物。",
+      "translation": "The exhibition hall displayed many precious cultural artifacts.",
+      "units": [
+        "展",
+        "览",
+        "馆",
+        "里",
+        "展",
+        "出",
+        "了",
+        "许",
+        "多",
+        "珍",
+        "贵",
+        "的",
+        "文",
+        "物"
+      ],
+      "pinyin": {
+        "lexical": "Zhǎnlǎnguǎn lǐ zhǎnchū le xǔduō zhēnguì de wénwù.",
+        "spoken": "Zhánlánguán lǐ zhǎnchū le xǔduō zhēnguì de wénwù."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          5,
+          3,
+          1,
+          1,
+          4,
+          5,
+          2,
+          4
+        ],
+        "spoken": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          1,
+          5,
+          3,
+          1,
+          1,
+          4,
+          5,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 42,
+      "hsk": 5,
+      "hanzi": "尽管遇到了困难，他始终没有放弃。",
+      "translation": "Despite the difficulties he faced, he never gave up.",
+      "units": [
+        "尽",
+        "管",
+        "遇",
+        "到",
+        "了",
+        "困",
+        "难",
+        "他",
+        "始",
+        "终",
+        "没",
+        "有",
+        "放",
+        "弃"
+      ],
+      "pinyin": {
+        "lexical": "Jǐnguǎn yùdào le kùnnan, tā shǐzhōng méiyǒu fàngqì.",
+        "spoken": "Jínguǎn yùdào le kùnnan, tā shǐzhōng méiyǒu fàngqì."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          4,
+          4,
+          5,
+          4,
+          5,
+          1,
+          3,
+          1,
+          2,
+          3,
+          4,
+          4
+        ],
+        "spoken": [
+          2,
+          3,
+          4,
+          4,
+          5,
+          4,
+          5,
+          1,
+          3,
+          1,
+          2,
+          3,
+          4,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 43,
+      "hsk": 5,
+      "hanzi": "这件事的影响比我们想象的要大得多。",
+      "translation": "The impact of this was far greater than we imagined.",
+      "units": [
+        "这",
+        "件",
+        "事",
+        "的",
+        "影",
+        "响",
+        "比",
+        "我",
+        "们",
+        "想",
+        "象",
+        "的",
+        "要",
+        "大",
+        "得",
+        "多"
+      ],
+      "pinyin": {
+        "lexical": "Zhè jiàn shì de yǐngxiǎng bǐ wǒmen xiǎngxiàng de yào dà de duō.",
+        "spoken": "Zhè jiàn shì de yíngxiǎng bí wǒmen xiǎngxiàng de yào dà de duō."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          4,
+          4,
+          5,
+          3,
+          3,
+          3,
+          3,
+          5,
+          3,
+          4,
+          5,
+          4,
+          4,
+          5,
+          1
+        ],
+        "spoken": [
+          4,
+          4,
+          4,
+          5,
+          2,
+          3,
+          2,
+          3,
+          5,
+          3,
+          4,
+          5,
+          4,
+          4,
+          5,
+          1
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 44,
+      "hsk": 5,
+      "hanzi": "在某种程度上，你的观点是有道理的。",
+      "translation": "To some extent, your point makes sense.",
+      "units": [
+        "在",
+        "某",
+        "种",
+        "程",
+        "度",
+        "上",
+        "你",
+        "的",
+        "观",
+        "点",
+        "是",
+        "有",
+        "道",
+        "理",
+        "的"
+      ],
+      "pinyin": {
+        "lexical": "Zài mǒu zhǒng chéngdù shàng, nǐ de guāndiǎn shì yǒu dàolǐ de.",
+        "spoken": "Zài móu zhǒng chéngdù shàng, nǐ de guāndiǎn shì yǒu dàolǐ de."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          3,
+          3,
+          2,
+          4,
+          4,
+          3,
+          5,
+          1,
+          3,
+          4,
+          3,
+          4,
+          3,
+          5
+        ],
+        "spoken": [
+          4,
+          2,
+          3,
+          2,
+          4,
+          4,
+          3,
+          5,
+          1,
+          3,
+          4,
+          3,
+          4,
+          3,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 45,
+      "hsk": 5,
+      "hanzi": "总统发表了长达一小时的演讲。",
+      "translation": "The president gave an hour-long speech.",
+      "units": [
+        "总",
+        "统",
+        "发",
+        "表",
+        "了",
+        "长",
+        "达",
+        "一",
+        "小",
+        "时",
+        "的",
+        "演",
+        "讲"
+      ],
+      "pinyin": {
+        "lexical": "Zǒngtǒng fābiǎo le cháng dá yī xiǎoshí de yǎnjiǎng.",
+        "spoken": "Zóngtǒng fābiǎo le cháng dá yì xiǎoshí de yánjiǎng."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          1,
+          3,
+          5,
+          2,
+          2,
+          1,
+          3,
+          2,
+          5,
+          3,
+          3
+        ],
+        "spoken": [
+          2,
+          3,
+          1,
+          3,
+          5,
+          2,
+          2,
+          4,
+          3,
+          2,
+          5,
+          2,
+          3
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair",
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 46,
+      "hsk": 5,
+      "hanzi": "老李把五百块钱存进了银行。",
+      "translation": "Lao Li deposited 500 yuan in the bank.",
+      "units": [
+        "老",
+        "李",
+        "把",
+        "五",
+        "百",
+        "块",
+        "钱",
+        "存",
+        "进",
+        "了",
+        "银",
+        "行"
+      ],
+      "pinyin": {
+        "lexical": "Lǎo Lǐ bǎ wǔbǎi kuài qián cún jìn le yínháng.",
+        "spoken": "Láo Lí bá wúbǎi kuài qián cún jìn le yínháng."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          2,
+          2,
+          4,
+          5,
+          2,
+          2
+        ],
+        "spoken": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          5,
+          2,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 47,
+      "hsk": 5,
+      "hanzi": "采取有效措施改善环境是当务之急。",
+      "translation": "Our top priority is to take effective steps to improve the environment.",
+      "units": [
+        "采",
+        "取",
+        "有",
+        "效",
+        "措",
+        "施",
+        "改",
+        "善",
+        "环",
+        "境",
+        "是",
+        "当",
+        "务",
+        "之",
+        "急"
+      ],
+      "pinyin": {
+        "lexical": "Cǎiqǔ yǒuxiào cuòshī gǎishàn huánjìng shì dāngwùzhījí.",
+        "spoken": "Cáiqǔ yǒuxiào cuòshī gǎishàn huánjìng shì dāngwùzhījí."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          3,
+          4,
+          4,
+          1,
+          3,
+          4,
+          2,
+          4,
+          4,
+          1,
+          4,
+          1,
+          2
+        ],
+        "spoken": [
+          2,
+          3,
+          3,
+          4,
+          4,
+          1,
+          3,
+          4,
+          2,
+          4,
+          4,
+          1,
+          4,
+          1,
+          2
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "third-tone-chain"
+      ]
+    },
+    {
+      "id": 48,
+      "hsk": 5,
+      "hanzi": "我简直不敢相信自己的眼睛。",
+      "translation": "I can hardly believe my eyes.",
+      "units": [
+        "我",
+        "简",
+        "直",
+        "不",
+        "敢",
+        "相",
+        "信",
+        "自",
+        "己",
+        "的",
+        "眼",
+        "睛"
+      ],
+      "pinyin": {
+        "lexical": "Wǒ jiǎnzhí bù gǎn xiāngxìn zìjǐ de yǎnjing.",
+        "spoken": "Wó jiǎnzhí bù gǎn xiāngxìn zìjǐ de yǎnjing."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          2,
+          4,
+          3,
+          1,
+          4,
+          4,
+          3,
+          5,
+          3,
+          5
+        ],
+        "spoken": [
+          2,
+          3,
+          2,
+          4,
+          3,
+          1,
+          4,
+          4,
+          3,
+          5,
+          3,
+          5
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair"
+      ]
+    },
+    {
+      "id": 49,
+      "hsk": 5,
+      "hanzi": "任何事情都有两面性，不能一概而论。",
+      "translation": "Everything has two sides. You can't make sweeping generalizations.",
+      "units": [
+        "任",
+        "何",
+        "事",
+        "情",
+        "都",
+        "有",
+        "两",
+        "面",
+        "性",
+        "不",
+        "能",
+        "一",
+        "概",
+        "而",
+        "论"
+      ],
+      "pinyin": {
+        "lexical": "Rènhé shìqing dōu yǒu liǎngmiànxìng, bù néng yīgài'érlùn.",
+        "spoken": "Rènhé shìqing dōu yǒu liǎngmiànxìng, bù néng yígài'érlùn."
+      },
+      "tones": {
+        "lexical": [
+          4,
+          2,
+          4,
+          5,
+          1,
+          3,
+          3,
+          4,
+          4,
+          4,
+          2,
+          1,
+          4,
+          2,
+          4
+        ],
+        "spoken": [
+          4,
+          2,
+          4,
+          5,
+          1,
+          3,
+          3,
+          4,
+          4,
+          4,
+          2,
+          2,
+          4,
+          2,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair",
+        "yi-sandhi"
+      ]
+    },
+    {
+      "id": 50,
+      "hsk": 5,
+      "hanzi": "只有不断总结经验，才能取得更大的进步。",
+      "translation": "We can make greater progress only if we keep learning from experience.",
+      "units": [
+        "只",
+        "有",
+        "不",
+        "断",
+        "总",
+        "结",
+        "经",
+        "验",
+        "才",
+        "能",
+        "取",
+        "得",
+        "更",
+        "大",
+        "的",
+        "进",
+        "步"
+      ],
+      "pinyin": {
+        "lexical": "Zhǐyǒu bùduàn zǒngjié jīngyàn, cáinéng qǔdé gèng dà de jìnbù.",
+        "spoken": "Zhíyǒu búduàn zǒngjié jīngyàn, cáinéng qǔdé gèng dà de jìnbù."
+      },
+      "tones": {
+        "lexical": [
+          3,
+          3,
+          4,
+          4,
+          3,
+          2,
+          1,
+          4,
+          2,
+          2,
+          3,
+          2,
+          4,
+          4,
+          5,
+          4,
+          4
+        ],
+        "spoken": [
+          2,
+          3,
+          2,
+          4,
+          3,
+          2,
+          1,
+          4,
+          2,
+          2,
+          3,
+          2,
+          4,
+          4,
+          5,
+          4,
+          4
+        ]
+      },
+      "spokenAccepted": [],
+      "tags": [
+        "neutral-tone",
+        "third-tone-pair",
+        "bu-sandhi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro'
+import SiteFooter from '../components/SiteFooter.astro'
+const marks = ['M4 12H28','M7 19L25 5','M4 6L16 18L28 6','M7 5L25 19','M16 12h.01']
+const toneName = ['First tone','Second tone','Third tone','Fourth tone','Neutral tone']
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Color2Hanzi',
+  url: 'https://color2hanzi.com/',
+  description: 'Free tool that colors Mandarin Pinyin and Hanzi by tone, with automatic Pinyin, spoken tone changes, tone practice, print, PNG and Anki export.',
+  applicationCategory: 'EducationalApplication',
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires a modern web browser with JavaScript',
+  inLanguage: 'en',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+}
+---
+<Base
+  title="Color2Hanzi – Color Pinyin and Hanzi by Mandarin Tones"
+  description="Free tool to color Mandarin Pinyin and Hanzi by tones. Make Chinese learning visual, intuitive, and effective."
+  ogTitle="Color2Hanzi – Learn Chinese Tones Visually"
+  ogDescription="Color Mandarin Pinyin and Hanzi by tone. Ideal for Chinese learners who want to see and memorize tones visually."
+  twitterDescription="Make Mandarin tone learning visual and intuitive with Color2Hanzi."
+  keywords="pinyin colorizer, hanzi tones, chinese learning tool, mandarin tones, tone colorizer, learn chinese with colors"
+  schema={schema}
+>
+<main>
+<header><h1>Color2{[...'Hanzi'].map((c,i)=><span class={'t'+(i+1)}>{c}</span>)}</h1>
+<button id="practice">Practice</button></header>
+<div class="row"><h2><label for="han">Hanzi</label></h2><button id="example">Try an example</button><button id="clear">Clear</button><button id="auto">Auto-generate Pinyin</button></div>
+<p>Each Hanzi character takes its color from the corresponding Pinyin tone on the same line.</p>
+<textarea id="han" lang="zh-CN" maxlength="2000" placeholder={'Example\n你好！我喜欢学习中文。\n每天一点点！'}></textarea>
+<div class="row second"><h2><label for="pin">Lexical Pinyin</label></h2></div>
+<textarea id="pin" maxlength="16000" spellcheck="false" placeholder={'Example\nNǐ hǎo! Wǒ xǐhuan xuéxí Zhōngwén.\nMei3 tian1 yi1 dian3 dian3!'}></textarea>
+<div id="spoken"><h2><label for="say">Spoken Pinyin</label></h2><p>Optional. You can edit the two readings separately.</p><textarea id="say" placeholder="Ní hǎo!" maxlength="16000" spellcheck="false"></textarea></div>
+<div class="center">
+<div id="mode" hidden><label>Color by tone <select id="reading"><option>Lexical</option><option>Spoken</option></select></label></div>
+<p id="msg" role="status">Enter Pinyin with tone marks or numbers from 1 to 5. Use 5 for the neutral tone.</p>
+<button class="primary" id="generate"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22a10 10 0 1 1 10-10c0 6-9 1-8 6 1 2 1 4-2 4Z"/>{[[6,12],[9,7],[14,6],[18,10]].map(([cx,cy])=><circle cx={cx} cy={cy} r="1"/>)}</svg>Generate</button>
+</div>
+<div class="tones">{marks.map((d,i)=><strong class={'toneMark t'+(i+1)} role="img" aria-label={toneName[i]} title={toneName[i]}><svg aria-hidden="true" width="32" height="24" viewBox="0 0 32 24"><path d={d} stroke="currentColor" stroke-width={i===4?7:4} stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg><small>{i+1}</small></strong>)}<button id="prefs">Settings</button></div>
+<div hidden id="settings">
+<div class="row">{[1,2,3,4,5].map(i=><label>Tone {i} <input type="color" id={'color'+i}/></label>)}<button id="reset">Reset</button></div>
+<div class="row"><label>Font size <input id="size" type="range" min="20" max="52" value="32"/></label><label><input type="checkbox" checked id="neutral"/> Treat unmarked syllables as neutral</label><label><input id="numbers" type="checkbox"/> Show tone numbers</label></div></div>
+{['Color-coded Pinyin','Color-coded Hanzi','Pinyin + Hanzi'].map((name,i)=><section>
+<div class="row"><b>{name}</b>
+{i===1&&<div class="row fonts">Font {[1,2,3].map(n=><button data-font={n}>{n}</button>)}</div>}
+{i===2&&<div class="row"><label><input type="checkbox" id="cp" checked/> Color Pinyin</label><label><input type="checkbox" id="ch" checked/> Color Hanzi</label></div>}
+<div class="row actions"><button disabled>Copy</button><button disabled>PNG</button><button disabled>Print</button></div></div>
+<div class="out" lang="zh-CN"></div></section>)}
+<div class="row end"><button id="anki" disabled>Export to Anki</button><button id="save" disabled>Save project</button><button id="load">Open project</button><input type="file" id="file" accept=".json" hidden/></div>
+<aside class="study" aria-labelledby="tips">
+<h2 id="tips">Best Practices to Get the Most Out of Your Studies</h2>
+<ol>
+<li><span aria-hidden="true" lang="zh-CN">一</span><div>Write each Pinyin syllable from memory and try to recall its tone. This strengthens active recall.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">二</span><div>Compare what you remembered with your course material or previous notes.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">三</span><div>Watch out for autocorrect. It may change tone marks or simplify Pinyin incorrectly.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">四</span><div>The color tool shows the tones you enter. Use it to observe patterns, repeat what you’ve learned, and improve.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">五</span><div>Hanzi characters are colored in the same order as the Pinyin tones.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">六</span><div>Read aloud. Hearing your own voice helps you remember the sound and tone of each syllable.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">七</span><div>Repeat the combinations you got wrong. Take your time and focus on one change at a time.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">八</span><div>Try making a simple sentence with the words you practiced. Context makes them easier to remember.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">九</span><div>Review the next day, even if you only have a few minutes. Short reviews help you remember what you learned.</div></li>
+<li><span aria-hidden="true" lang="zh-CN">十</span><div>Bookmark this page so you can find it easily for your next study session.</div></li>
+</ol></aside>
+<div class="share">
+<strong>Did learning feel easier? Share this page with your friends!</strong>
+<div class="row"><a href="https://color2hanzi.com/">color2hanzi.com</a>
+<button id="copyLink" class="primary"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>Copy link</button></div>
+<p id="shareStatus" role="status"></p></div>
+<SiteFooter />
+</main>
+<dialog aria-labelledby="title"><div class="row"><h2 id="title">Tone practice</h2><button id="close">Close</button></div>
+<div id="setup">
+<fieldset class="tabs"><legend>Practice mode</legend><label><input id="random" type="radio" name="type" checked/> Random sentences</label><label><input id="custom" type="radio" name="type"/> My own text</label></fieldset>
+<div id="options">
+<fieldset id="levels"><legend>HSK levels</legend><label><input type="checkbox" id="every" checked/> All</label>{[1,2,3,4,5].map(n=><label><input type="checkbox" checked value={n} class="level"/> HSK {n}</label>)}</fieldset>
+<div class="row"><label>Sentences <input id="count" type="number" value="10" min="1" max="50"/></label><button id="max">All (50)</button>
+<label>Translation <select id="tr"><option value="after">After answering</option><option value="before">From the start</option><option value="off">Hidden</option></select></label></div>
+<p id="available"></p></div>
+<div id="personal" hidden><p>Choose a reading. If the Hanzi matches the text in the generator, practice will use the Pinyin you entered, including your edits.</p><textarea id="quiz" maxlength="2000" placeholder="你好！"></textarea></div>
+<div class="row"><fieldset><legend>Reading</legend><label><input name="kind" type="radio" checked id="lex"/> Lexical Pinyin</label> <label><input name="kind" type="radio" id="spokenQuiz"/> Spoken Pinyin</label></fieldset><button id="sample" hidden>Try an example</button><button class="primary" id="start">Start</button></div><button id="history">History</button><p id="warning" role="alert"></p></div>
+<div hidden id="report"><h2 id="grade"></h2><div id="details"></div><div class="row end"><button id="wipe">Clear history</button><button class="primary" id="another">New session</button></div></div>
+<div id="round" hidden><div id="session"><div class="row"><b id="counter"></b><span id="running"></span></div><progress id="bar"></progress><div lang="zh-CN" id="sentence"></div><div id="translation"></div></div><p id="progress" role="status"></p><b id="reference"></b><div id="solution" lang="zh-Latn"></div><div id="cards"></div>
+<div id="keys" class="row">{marks.map((d,i)=><button class="toneMark" aria-label={toneName[i]+' ('+(i+1)+')'} title={toneName[i]}><svg aria-hidden="true" width="32" height="24" viewBox="0 0 32 24"><path d={d} stroke="currentColor" stroke-width={i===4?7:4} stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg><small>{i+1}</small></button>)}</div>
+<div id="score"></div><div class="row end"><button id="finish" hidden>Finish</button><button id="next" class="primary" hidden>Next sentence</button><button id="again">Try again</button><button id="new">New exercise</button></div></div></dialog>
+<div id="notice" role="status"></div>
+<script>import '../app'</script>
+</Base>

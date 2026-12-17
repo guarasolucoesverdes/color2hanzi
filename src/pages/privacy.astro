@@ -1,0 +1,73 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+const email = "erikmelo.alisca@gmail.com";
+---
+
+<Base
+  title="Privacy Policy | Color2Hanzi"
+  description="How Color2Hanzi handles your text, browser storage, hosting logs and advertising."
+>
+  <main class="page">
+    <SiteHeader />
+    <article>
+      <h1>Privacy Policy</h1>
+      <p>Last updated: December 15, 2026.</p>
+
+      <h2>Summary</h2>
+      <p>
+        Color2Hanzi processes the text you type in your own browser. It has no accounts and no database, and it
+        does not send your text to our servers.
+      </p>
+
+      <h2>Your text</h2>
+      <p>
+        Hanzi and Pinyin that you enter are processed locally on your device. Project files you save are
+        downloaded to your device and are not uploaded anywhere.
+      </p>
+
+      <h2>Data stored in your browser</h2>
+      <p>
+        Color2Hanzi stores your display preferences (tone colors, text size and font) and your Practice history
+        (date, mode, score, the exercise numbers and the tones you chose) in your browser's local storage, so they
+        are remembered on your next visit. The text you type is not saved there. You can remove this data at any
+        time with Clear history in Practice or by clearing site data in your browser.
+      </p>
+
+      <h2>Hosting and server logs</h2>
+      <p>
+        The site is delivered by a hosting provider (Vercel). Like most web hosts, it may process technical
+        information such as IP address, browser type and requested page in server logs, for security and
+        operation of the service. Please see the hosting provider's own privacy policy for details.
+      </p>
+
+      <h2>Advertising</h2>
+      <p>
+        Color2Hanzi may display ads served by Google AdSense. Google and its partners may use cookies or similar
+        technologies to serve and measure ads, and to show personalized ads where permitted. In the European
+        Economic Area, the United Kingdom and Switzerland, personalized ads are shown only if you consent
+        through the consent message on the site. Ad providers do not receive the text you type into the tool.
+      </p>
+      <p>
+        You can manage ad personalization at
+        <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a> and learn how Google
+        uses data at
+        <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>.
+      </p>
+
+      <h2>Children</h2>
+      <p>Color2Hanzi is not directed at children, and we do not knowingly collect personal information from them.</p>
+
+      <h2>Your rights and contact</h2>
+      <p>
+        If you have a question about this policy or about your data, including a request under laws such as the
+        GDPR or Brazil's LGPD, write to <a href={"mailto:" + email}>{email}</a>.
+      </p>
+
+      <h2>Changes</h2>
+      <p>We may update this policy. The date at the top shows when it last changed.</p>
+    </article>
+    <SiteFooter />
+  </main>
+</Base>

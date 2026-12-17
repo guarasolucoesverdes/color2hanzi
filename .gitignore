@@ -1,4 +1,19 @@
-# Local Netlify folder
-.netlify
+node_modules/
+dist/
+local/
+.astro/
+.vercel/
 
-.vercel
+.netlify/
+build/
+.env
+.env.*
+!.env.example
+*.log
+
+.netlify/
+build/
+.env
+.env.*
+!.env.example
+*.log

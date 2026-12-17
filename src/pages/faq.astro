@@ -1,0 +1,80 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+
+const faq = [
+  [
+    "What is Color2Hanzi?",
+    "A free web tool that colors Pinyin and Hanzi by Mandarin tone. It can suggest Pinyin automatically, show spoken tone changes, and run tone practice with 50 sentences from HSK 1 to 5 or with your own text. You can export to print, PNG, Anki or a project file.",
+  ],
+  [
+    "Is it free?",
+    "Yes. Color2Hanzi is free to use and may show ads to cover its costs.",
+  ],
+  [
+    "Is my text uploaded to a server?",
+    "No. Your text is processed locally in your browser. Color2Hanzi has no accounts and does not store your text on a server. Hosting and advertising providers may collect technical data as described on the Privacy page.",
+  ],
+  [
+    "Do I have to type the Pinyin myself?",
+    "No. Type or paste Hanzi and press Auto-generate Pinyin to fill the lexical and spoken readings, then edit them if needed. You can also type your own Pinyin and press Generate.",
+  ],
+  [
+    "How accurate is the automatic Pinyin?",
+    "It is a good starting point, but characters with several readings (多音字) and neutral tones can be wrong. Review the result, edit the Pinyin fields and press Generate again. Automatic readings are tuned mainly for Simplified Chinese, so check them if you use Traditional characters.",
+  ],
+  [
+    "What is the difference between lexical and spoken tones?",
+    "Lexical tones are the tones listed in a dictionary. Spoken tones apply common tone changes, such as 你好 being pronounced ní hǎo. Use Color by tone to choose which reading is colored.",
+  ],
+  [
+    "How do I type tones?",
+    "Use tone marks (nǐ hǎo) or numbers from 1 to 5 (ni3 hao3), and 5 for the neutral tone. By default, a syllable without a mark or number is treated as neutral; you can change this in Settings. If a word can be split in more than one way, separate the syllables with a space or an apostrophe, as in xi'an.",
+  ],
+  [
+    "How does Practice work?",
+    "Practice has two modes. Random sentences uses the built-in sentences, 10 for each HSK level from 1 to 5, and lets you pick the levels, the number of sentences and when the translation appears. My own text lets you practice with text you type. You mark the tone of each syllable, then see your score and your tone mix-ups. Past sessions are listed under History and stay in your browser.",
+  ],
+  [
+    "Is there a length limit?",
+    "Each Hanzi box accepts about 2,000 characters, and each Pinyin box about 16,000. Very long images may fail to export, so use Print and save as PDF for long texts.",
+  ],
+  [
+    "How do I save a PDF?",
+    "Press Print on any result and choose Save as PDF in your browser's print dialog.",
+  ],
+  [
+    "How do I import into Anki?",
+    "Press Export to Anki, then import the downloaded text file in Anki. Each line of your text becomes one card, with the Hanzi on the front and the colored Pinyin on the back. The file uses HTML formatting, so keep HTML enabled in the fields.",
+  ],
+  [
+    "Can I save my work?",
+    "Press Save project to download a small file, and Open project to load it later. Your colors, text size and font choices, and your practice history, are remembered in your browser.",
+  ],
+  [
+    "Which browsers work?",
+    "Recent versions of Chrome, Edge, Firefox and Safari, on desktop and mobile.",
+  ],
+];
+---
+
+<Base
+  title="FAQ | Color2Hanzi"
+  description="Answers about Color2Hanzi: automatic Pinyin, dictionary and spoken tones, tone practice, Anki export, privacy and limits."
+>
+  <main class="page">
+    <SiteHeader />
+    <article>
+      <h1>Frequently asked questions</h1>
+      {faq.map(([q, a]) => (
+        <>
+          <h2>{q}</h2>
+          <p>{a}</p>
+        </>
+      ))}
+      <p><a class="cta" href="/">Open Color2Hanzi</a></p>
+    </article>
+    <SiteFooter />
+  </main>
+</Base>

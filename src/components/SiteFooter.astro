@@ -1,0 +1,16 @@
+---
+const links = [
+  ["/mandarin-tones/", "Mandarin tones"],
+  ["/faq/", "FAQ"],
+  ["/about/", "About"],
+  ["/privacy/", "Privacy"],
+  ["/contact/", "Contact"],
+];
+---
+
+<footer>
+  <nav aria-label="Site">
+    {links.map(([href, label]) => <a href={href}>{label}</a>)}
+  </nav>
+  Color2Hanzi · Text is processed locally in your browser
+</footer>

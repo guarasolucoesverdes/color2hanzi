@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+const email = "erikmelo.alisca@gmail.com";
+---
+
+<Base
+  title="Contact | Color2Hanzi"
+  description="Contact Color2Hanzi to report a problem, suggest an improvement or ask a question."
+>
+  <main class="page">
+    <SiteHeader />
+    <article>
+      <h1>Contact</h1>
+      <p>
+        Questions, bug reports and suggestions are welcome. Write to
+        <a href={"mailto:" + email}>{email}</a>.
+      </p>
+      <p>
+        For a bug report, please include your browser and device, and a short example of the text that caused
+        the problem. Please do not send sensitive personal information.
+      </p>
+    </article>
+    <SiteFooter />
+  </main>
+</Base>

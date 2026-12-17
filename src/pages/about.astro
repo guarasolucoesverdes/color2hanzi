@@ -1,0 +1,40 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+---
+
+<Base
+  title="About | Color2Hanzi"
+  description="Color2Hanzi is a free, independent tool that helps Mandarin learners see tones by coloring Pinyin and Hanzi."
+>
+  <main class="page">
+    <SiteHeader />
+    <article>
+      <h1>About Color2Hanzi</h1>
+      <p>
+        Color2Hanzi is a free, independent tool for people learning Mandarin. Tones are hard to hear at first,
+        and seeing them can make patterns easier to notice. The tool colors Pinyin and Hanzi by tone, suggests
+        Pinyin automatically, shows spoken tone changes, and lets you practice recognizing tones.
+      </p>
+      <h2>How it works</h2>
+      <p>
+        Everything runs in your browser. Your text is not sent to a server. Automatic Pinyin is generated on
+        your device, and results are meant to be reviewed and edited by you.
+      </p>
+      <h2>Credits</h2>
+      <p>Color2Hanzi is built with open-source software:</p>
+      <ul>
+        <li>pinyin-pro, for automatic Pinyin (MIT License, © zh-lx)</li>
+        <li>html-to-image, for PNG export (MIT License, © W.Y.)</li>
+        <li>Astro, for building the site</li>
+      </ul>
+      <h2>Feedback</h2>
+      <p>
+        Found a mistake in a reading, or have an idea? Please <a href="/contact/">get in touch</a>. Read the
+        <a href="/mandarin-tones/">guide to Mandarin tones</a> or the <a href="/faq/">FAQ</a> to learn more.
+      </p>
+    </article>
+    <SiteFooter />
+  </main>
+</Base>

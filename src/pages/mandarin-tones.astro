@@ -1,0 +1,112 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+
+const tones = [
+  ["t1", "mā", "妈", "High and level", "mother"],
+  ["t2", "má", "麻", "Rising, like asking “what?”", "hemp"],
+  ["t3", "mǎ", "马", "Low; dips and then rises when said alone", "horse"],
+  ["t4", "mà", "骂", "Sharp fall", "to scold"],
+  ["t5", "ma", "吗", "Light and short", "question particle"],
+];
+const sandhi = [
+  ["你好", "nǐ hǎo", "ní hǎo", "A third tone before another third tone becomes a second tone."],
+  ["不是", "bù shì", "bú shì", "不 becomes bú before a fourth tone."],
+  ["一个", "yī gè", "yí gè", "一 becomes yí before a fourth tone."],
+  ["一天", "yī tiān", "yì tiān", "一 becomes yì before a first, second or third tone."],
+];
+---
+
+<Base
+  title="Mandarin Tones Explained | Color2Hanzi"
+  description="A clear guide to the four Mandarin tones, the neutral tone and tone changes (sandhi), with examples and a color method for practice."
+>
+  <main class="page">
+    <SiteHeader />
+    <article>
+      <h1>Mandarin tones explained</h1>
+      <p>
+        Mandarin uses pitch to tell words apart. The syllable <em>ma</em> can mean mother, hemp, horse or
+        “to scold”, depending on its tone. Pinyin writes the tone as a mark above the vowel, and Color2Hanzi
+        turns those marks into colors so the pattern of a sentence is visible at a glance.
+      </p>
+
+      <h2>The four tones and the neutral tone</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Tone</th><th>Pinyin</th><th>Hanzi</th><th>Pitch</th><th>Meaning</th></tr>
+          </thead>
+          <tbody>
+            {tones.map(([cls, py, hz, pitch, meaning], i) => (
+              <tr>
+                <td>{i < 4 ? `Tone ${i + 1}` : "Neutral"}</td>
+                <td><span class={cls}>{py}</span></td>
+                <td><span class={cls + " hz"} lang="zh-CN">{hz}</span></td>
+                <td>{pitch}</td>
+                <td>{meaning}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Tone numbers are an alternative to marks: <em>ma1, ma2, ma3, ma4, ma5</em>. The vowel ü is often typed as
+        <em>v</em> or <em>u:</em>, as in <em>lv4</em> for lǜ.
+      </p>
+
+      <h2>Where the tone mark goes</h2>
+      <ol>
+        <li>If the syllable has an <em>a</em> or an <em>e</em>, the mark goes on it (hǎo, lèi).</li>
+        <li>In <em>ou</em>, the mark goes on the <em>o</em> (gōu).</li>
+        <li>Otherwise, the mark goes on the last vowel (liú, duì).</li>
+      </ol>
+
+      <h2>Tone changes (tone sandhi)</h2>
+      <p>
+        Some tones change in speech. Dictionaries and textbooks usually print the original tone, so it helps to
+        see both the lexical (dictionary) tones and the spoken tones. Color2Hanzi can color by either one.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Hanzi</th><th>Lexical</th><th>Spoken</th><th>Rule</th></tr>
+          </thead>
+          <tbody>
+            {sandhi.map(([hz, dict, spoken, rule]) => (
+              <tr>
+                <td><span class="hz" lang="zh-CN">{hz}</span></td>
+                <td>{dict}</td>
+                <td>{spoken}</td>
+                <td>{rule}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Counting and ordinals keep the original tone: <em>yī, èr, sān</em> and <em>dì yī</em>. Longer chains of
+        third tones follow more detailed rules that depend on phrasing, so treat automatic results as a
+        starting point and check them against a teacher or a reliable course.
+      </p>
+
+      <h2>How color helps</h2>
+      <p>
+        Color is a memory aid. It makes tone patterns easy to notice, but it does not replace listening and
+        speaking. There is no universal color standard for tones. Color2Hanzi uses red, orange, green, blue and
+        gray by default, and you can change every color in Settings.
+      </p>
+
+      <h2>A simple practice routine</h2>
+      <ol>
+        <li>Write the Pinyin for a short sentence from memory, with tone numbers or marks.</li>
+        <li>Press Generate and compare your tones with the colors.</li>
+        <li>Open Practice, choose random sentences or your own text, and mark each tone without looking at the Pinyin.</li>
+        <li>Say the sentence aloud, and export it to Anki if you want to review it later.</li>
+      </ol>
+      <p><a class="cta" href="/">Open Color2Hanzi</a></p>
+    </article>
+    <SiteFooter />
+  </main>
+</Base>
