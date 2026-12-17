@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-const email = "erikmelo.alisca@gmail.com";
+import Email from "../components/Email.astro";
 ---
 
 <Base
@@ -13,7 +13,7 @@ const email = "erikmelo.alisca@gmail.com";
     <SiteHeader />
     <article>
       <h1>Privacy Policy</h1>
-      <p>Last updated: December 15, 2026.</p>
+      <p>Last updated: December 17, 2026.</p>
 
       <h2>Summary</h2>
       <p>
@@ -56,14 +56,19 @@ const email = "erikmelo.alisca@gmail.com";
         <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>.
       </p>
 
+      <h2>Email and support</h2>
+      <p>If you send an email, Erik receives your address and message to respond to your request.
+        The support link opens Buy Me a Coffee in a new tab. Its privacy policy applies there.</p>
+
       <h2>Children</h2>
       <p>Color2Hanzi is not directed at children, and we do not knowingly collect personal information from them.</p>
 
       <h2>Your rights and contact</h2>
       <p>
         If you have a question about this policy or about your data, including a request under laws such as the
-        GDPR or Brazil's LGPD, write to <a href={"mailto:" + email}>{email}</a>.
+        GDPR or Brazil's LGPD, please email Erik.
       </p>
+      <Email />
 
       <h2>Changes</h2>
       <p>We may update this policy. The date at the top shows when it last changed.</p>

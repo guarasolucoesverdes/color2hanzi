@@ -10,6 +10,6 @@ if(!js.includes('globalThis.pinyinPro')||js.length>100000)throw Error('Check ext
 const html=read('dist/index.html').replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'').replace(/<link[^>]+rel="stylesheet"[^>]*>/g,'')
 .replace('</head>',()=>'<style>'+read('src/style.css')+'</style></head>')
 .replace('</body>',()=>'<script src="./pinyin-pro.js"></script>\n<script>'+js.replaceAll('</script','<\\/script')+'</script></body>');
-fs.writeFileSync('local/Color2Hanzi_v1_7_EN.html',html);
+fs.writeFileSync('local/Color2Hanzi_v1_8_EN.html',html);
 fs.copyFileSync('public/exercises-en.json','local/exercises-en.json');
 fs.writeFileSync('local/pinyin-pro.js','/*! '+read('node_modules/pinyin-pro/LICENSE')+' */\n'+read('node_modules/pinyin-pro/dist/index.js'));

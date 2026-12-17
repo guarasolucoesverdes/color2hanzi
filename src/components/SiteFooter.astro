@@ -9,6 +9,15 @@ const links = [
 ---
 
 <footer>
+  <div class="coffee">
+    <span>Enjoying Color2Hanzi? Help keep it free.</span>
+    <a href="https://buymeacoffee.com/erikkmelo" target="_blank" rel="noopener noreferrer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 9h14v5a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zM17 10h2a3 3 0 0 1 0 6h-2M7 6V3m5 3V3"/>
+      </svg>
+      Buy me a coffee
+    </a>
+  </div>
   <nav aria-label="Site">
     {links.map(([href, label]) => <a href={href}>{label}</a>)}
   </nav>

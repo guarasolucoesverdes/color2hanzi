@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-const email = "erikmelo.alisca@gmail.com";
+import Email from "../components/Email.astro";
 ---
 
 <Base
@@ -14,9 +14,9 @@ const email = "erikmelo.alisca@gmail.com";
     <article>
       <h1>Contact</h1>
       <p>
-        Questions, bug reports and suggestions are welcome. Write to
-        <a href={"mailto:" + email}>{email}</a>.
+        Questions, bug reports and suggestions are welcome. Use the button below to email Erik.
       </p>
+      <Email />
       <p>
         For a bug report, please include your browser and device, and a short example of the text that caused
         the problem. Please do not send sensitive personal information.

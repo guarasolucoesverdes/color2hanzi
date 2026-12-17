@@ -1,0 +1,30 @@
+<div class="contact-tools">
+  <button type="button" id="reveal-email" hidden>Show email address</button>
+  <a id="mail-link" hidden></a>
+  <button type="button" id="copy-email" hidden>Copy email</button>
+  <span role="status" id="copy-result"></span>
+  <noscript>Enable JavaScript to reveal the email address.</noscript>
+</div>
+<script>
+  const show = document.querySelector<HTMLButtonElement>('#reveal-email')!;
+  const link = document.querySelector<HTMLAnchorElement>('#mail-link')!;
+  const copy = document.querySelector<HTMLButtonElement>('#copy-email')!;
+  const status = document.querySelector('#copy-result')!;
+  show.hidden = false;
+  show.onclick = () => {
+    const address = atob('ZXJpa21lbG9lbmdlbmhlaXJvYW1iaWVudGFsQGdtYWlsLmNvbQ==');
+    link.textContent = address;
+    link.href = 'mailto:' + address + '?subject=Color2Hanzi';
+    show.hidden = true;
+    link.hidden = copy.hidden = false;
+    link.focus();
+  };
+  copy.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(link.textContent!);
+      status.textContent = 'Email copied.';
+    } catch {
+      status.textContent = 'Select the address and copy it manually.';
+    }
+  };
+</script>

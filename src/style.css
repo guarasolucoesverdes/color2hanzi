@@ -523,3 +523,33 @@ a.cta {
 a.cta:hover {
   background: #17598b;
 }
+
+.coffee, .contact-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.coffee {
+  justify-content: center;
+  margin: 0 auto 22px;
+  padding: 20px 8px;
+  border-block: 1px solid #e3e3e3;
+  font-size: 15px;
+  color: #333;
+}
+.coffee a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffdf69;
+  color: #211c10;
+  border-radius: 24px;
+  padding: 11px 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.coffee a:hover { background: #ffcf33; }
+.contact-tools [hidden] { display: none; }
+#mail-link { overflow-wrap: anywhere; min-width: 0; }
+@media print { .coffee, .contact-tools button { display: none; } }
